@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "tool_version": "0.1.0",
+  "status": "fail",
+  "sheet_size": [
+    128,
+    32
+  ],
+  "expected_size": [
+    128,
+    32
+  ],
+  "frame_count": 4,
+  "finding_count": 6,
+  "findings": [
+    {
+      "code": "MARGIN",
+      "frame": 1,
+      "clip": null,
+      "message": "Visible pixels enter required transparent border"
+    },
+    {
+      "code": "MARGIN",
+      "frame": 2,
+      "clip": null,
+      "message": "Visible pixels enter required transparent border"
+    },
+    {
+      "code": "EMPTY_FRAME",
+      "frame": 3,
+      "clip": null,
+      "message": "Active frame has no visible pixels"
+    },
+    {
+      "code": "BASELINE_DRIFT",
+      "frame": 1,
+      "clip": "walk",
+      "message": "Baseline differs from clip median"
+    },
+    {
+      "code": "CENTER_DRIFT",
+      "frame": 1,
+      "clip": "walk",
+      "message": "Horizontal center differs from clip median"
+    },
+    {
+      "code": "CENTER_DRIFT",
+      "frame": 2,
+      "clip": "walk",
+      "message": "Horizontal center differs from clip median"
+    }
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "row": 0,
+      "column": 0,
+      "bbox": [
+        6,
+        5,
+        24,
+        28
+      ],
+      "coverage": 0.3125,
+      "baseline": 27,
+      "center_x2": 29,
+      "pixel_hash": "680b1f5d5b3240be99df8157f1b96ee0fbab78d6af35b16ecec256e9753c2d25",
+      "ignored": false
+    },
+    {
+      "frame": 1,
+      "row": 0,
+      "column": 1,
+      "bbox": [
+        8,
+        0,
+        32,
+        22
+      ],
+      "coverage": 0.305664,
+      "baseline": 21,
+      "center_x2": 39,
+      "pixel_hash": "2c3c8d96937a0d7704195b737543a63e96121059a9c8c84010f28293eb9fdfc5",
+      "ignored": false
+    },
+    {
+      "frame": 2,
+      "row": 0,
+      "column": 2,
+      "bbox": [
+        0,
+        5,
+        17,
+        28
+      ],
+      "coverage": 0.307617,
+      "baseline": 27,
+      "center_x2": 16,
+      "pixel_hash": "b44474a7a641828a5894564705a0285ab19d7da4e295944585440b84ab8b09cb",
+      "ignored": false
+    },
+    {
+      "frame": 3,
+      "row": 0,
+      "column": 3,
+      "bbox": null,
+      "coverage": 0.0,
+      "baseline": null,
+      "center_x2": null,
+      "pixel_hash": null,
+      "ignored": false
+    }
+  ]
+}

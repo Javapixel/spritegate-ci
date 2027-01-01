@@ -1,0 +1,13 @@
+{
+  "cell_width": 32,
+  "cell_height": 32,
+  "columns": 4,
+  "rows": 1,
+  "padding": 2,
+  "alpha_threshold": 32,
+  "min_coverage": 0.05,
+  "max_coverage": 0.7,
+  "max_baseline_shift": 2,
+  "max_center_shift": 3,
+  "clips": [{"name": "walk", "frames": [0, 1, 2, 3]}]
+}

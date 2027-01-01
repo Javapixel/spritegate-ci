@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "tool_version": "0.1.0",
+  "status": "pass",
+  "sheet_size": [
+    128,
+    32
+  ],
+  "expected_size": [
+    128,
+    32
+  ],
+  "frame_count": 4,
+  "finding_count": 0,
+  "findings": [],
+  "frames": [
+    {
+      "frame": 0,
+      "row": 0,
+      "column": 0,
+      "bbox": [
+        6,
+        5,
+        24,
+        28
+      ],
+      "coverage": 0.3125,
+      "baseline": 27,
+      "center_x2": 29,
+      "pixel_hash": "680b1f5d5b3240be99df8157f1b96ee0fbab78d6af35b16ecec256e9753c2d25",
+      "ignored": false
+    },
+    {
+      "frame": 1,
+      "row": 0,
+      "column": 1,
+      "bbox": [
+        8,
+        5,
+        26,
+        28
+      ],
+      "coverage": 0.3125,
+      "baseline": 27,
+      "center_x2": 33,
+      "pixel_hash": "f792daec7a13eb0a38831daf7fe8774e36a4b1be6f6f1558f6dca16e53c97eb0",
+      "ignored": false
+    },
+    {
+      "frame": 2,
+      "row": 0,
+      "column": 2,
+      "bbox": [
+        6,
+        5,
+        24,
+        28
+      ],
+      "coverage": 0.3125,
+      "baseline": 27,
+      "center_x2": 29,
+      "pixel_hash": "50d224b86377d630f85922e060a4d72a4defff83ce09dd1e145297276b47b639",
+      "ignored": false
+    },
+    {
+      "frame": 3,
+      "row": 0,
+      "column": 3,
+      "bbox": [
+        8,
+        5,
+        26,
+        28
+      ],
+      "coverage": 0.3125,
+      "baseline": 27,
+      "center_x2": 33,
+      "pixel_hash": "ebf6e5c329dc4b0af1a89593f1a661e71c49d5a42e754a2e336b39496301794c",
+      "ignored": false
+    }
+  ]
+}
